@@ -16,12 +16,14 @@ lang: 'zh_CN'
 
 **Security** - methods taken to **prevent unauthorised access to data** and to **recover data** if lost or corrupted.
 
-- **Software Security** - the collection of methods used to protect computer programs and sensitive information they handle against malicious attacks.
+- **Software Security** - the collection of methods used to protect computer programs and sensitive information they handle against **malicious attacks**.
 - **Hardware Security** - vulnerability protection that comes in the form of a physical device rather than the software.
 
-**Privacy** - freedom from unauthorised intrusion.
+  > Provide protection for hardware devices.
 
-**Data Integrity** - the accuracy, completeness and consistency of data.
+**Privacy** - freedom from unauthorised intrusion 入侵.
+
+**Data Integrity** - the **accuracy**, **completeness** and **consistency** of data.
 
 - TO MAINTAIN the **accuracy** 准确性, **completion** 完整性, and **consistence** 一致性 of data
 - DURING: data entry (visual check, double entry) and data transfer (parity check, checksum)
@@ -32,7 +34,7 @@ lang: 'zh_CN'
 
 **Access Control & Access Right** - use of access level to ensure **only authorised users can gain access to certain data**.
 
-**Encryption** - the use of encryption keys to **make data meaningless** without the correct decryption key.
+**Encryption** - the use of **encryption keys** and **encryption algorithm** to **make data meaningless** without the correct decryption key.
 
 **Firewall** - software or hardware that sits between a computer and external network that monitors and **filters all incoming and outgoing activities**.
 
@@ -40,7 +42,7 @@ lang: 'zh_CN'
 
 **Digital Signatures** - a way of validating the authenticity of a digital document and identifying the sender.
 
-**Biometrics** - use biological features to identify a person, e.g. fingerprints and iris
+**Biometrics** - use **biological features** to identify a person, e.g. fingerprints and iris
 
 ---
 

@@ -198,11 +198,11 @@ An instruction set stores all the machine code instructions used by a CPU, it in
 
 **ALU** can add two values together and compare to two values. The ALU can perform **arithmetic** and **logic** operation. 
 
-The **CU** sends control signals to order components in the computer. The CU ensures **synchronisation** of data flow and program instructions.
+The **CU** sends **control signals** to order components in the computer. The CU ensures **synchronisation** of data flow and program instructions.
 
 The communicate to each other by buses and flags: The CU uses flags (binary value) to tell the ALU what to do.
 
-**Registers** are the temporary storage devices that can hold data and instructions. Different registers has different specific purpose.
+**Registers** are the **temporary storage devices** that can hold data and instructions. Different registers has different specific purpose.
 
 **CPU bus** is simply a group of wires that connect multiple components inside a computer.
 The disadvantage of the bus is that you can only have one number on it at a time.
@@ -219,20 +219,20 @@ Von Neumann Architecture mainly focus on the CU, ALU, memory unit, I/O and many 
 
 > **Shared Stored-program computer concept.**
 >
-> - instruction data and program data are stored in the same memory
-> - instructions are fetched and executed sequentially
-> - An instruction fetch and data operation cannot occur at the same time because they share a common bus.
+> - **instruction data and program data** are stored in the **same memory**
+> - **instructions** are fetched and executed **sequentially** 按一定顺序的
+> - An instruction fetch and data operation **cannot occur at the same time** because they **share a common bus.**
 
 ---
 
 ### CPU performance
 
-- **System clock** — produces timing signals to ensure synchronisation takes place.
+- **System clock** — **produces timing signals** to ensure **synchronisation** 同步 takes place.
   ↑ clock speed ↑ performance.
 
-- **Bus width** — the number of bits can travel along the bus at a time.
+- **Bus width** — the number of **bits** can travel along the bus at a time.
   ↑ Bus width ↑ performance.
-- **Core** — A unit made of ALU, CU and registers which is a part of CPU.
+- **Core** — **A unit made of ALU, CU and registers** which is a part of CPU.
   ↑ Core number ↑ performance.
 - **word size** — group of bits used by a computer to represent a single unit.
   ↑ word size ↑ performance.
@@ -241,15 +241,15 @@ Von Neumann Architecture mainly focus on the CU, ALU, memory unit, I/O and many 
 
 ### Computer Port
 
-Port is an external connection to a computer which allows it to communicate with various peripheral devices. A number of different port technologies exist.
+**Port** is an **external connection** to a computer which allows it to communicate with various **peripheral devices**. A number of different port technologies exist.
 
-**HDMI port** — allows both audio and visual output from a computer to HDMI-enable device. This technology supports high-definition signals.
+**HDMI port** — allows both **audio** and **visual** output from a computer to HDMI-enable device. This technology supports high-definition signals. Use **digital** signals.
 
-**USB port** — The Universal Serial Bus is an asynchronous serial data transmission method. The USB cable consists of a four-wired shielded cable (power, earth and 2 for data transmission). The USB system has become the industry standard, but there are more.
+**USB port** — The **Universal Serial Bus** is an asynchronous serial data transmission method. The USB cable consists of a four-wired shielded cable (power, earth and 2 for data transmission). The USB system has become the industry standard, but there are more.
 
 **Ethernet Port** — an opening on a computer to network equipment that Ethernet cables plug into. Used to connect to the device to the ethernet.
 
-**VGA** - Video Graphics Array, transfer analogue signals
+**VGA** - Video Graphics Array, transfer **analogue** signals, only support 720P resolution.
 
 #### USB
 
@@ -257,10 +257,10 @@ Port is an external connection to a computer which allows it to communicate with
 
 **When plugged in:**
 
-1. the computer automatically detects that a device is present.
-2. the device is automatically recognised.
+1. the computer **automatically detects** that a device is present.
+2. the device is automatically **recognised**.
 3. load the appropriate device driver.
-4. If the device is not found, then it will search the device driver.
+4. If the device driver is not found, then it will search the device driver.
 
 | 优点 (Pros)                        | 缺点 (Cons)            |
 | :--------------------------------- | :--------------------- |
@@ -314,9 +314,9 @@ Port is an external connection to a computer which allows it to communicate with
 
 ---
 
-### Interruption
+### Interruption 中断
 
-Interruption is a signal that can cause the processor to **temporarily stop** what it is doing and service the interruption.
+Interruption is a **signal** that can cause the processor to **temporarily stop** what it is doing and service the interruption.
 
 It allows the processor to do multiple task in the same time.
 
@@ -325,14 +325,14 @@ But it requires to store the paused program into the memory. It uses more space.
 Types of Interrupts:
 
 1. I/O Event: for example the key board event will cause interrupt so the processor is able to respond to the user's instruction.
-2. a timing signal.
+2. a timing signal
 3. Software error
 
 Steps of handling an interrupt:
 
 1. Receive the interrupt signal.
 2. Processor saves the state of current program in memory.
-3. Identify the interrupt type and establish the level of interrupt priority.
+3. Identify the interrupt type and establish the level of interrupt **priority**.
 4. Once the interrupt has been fully serviced, the status of interrupt task is reinstated.
 
 ## Assembly Language
